@@ -1,22 +1,7 @@
 {
   "username": "Sleepstars",
-  "totalContributions": 7126,
+  "totalContributions": 7125,
   "weeks": [
-    {
-      "firstDay": "2025-11-28",
-      "days": [
-        {
-          "date": "2025-11-28",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-11-29",
-          "count": 4,
-          "level": 1
-        }
-      ]
-    },
     {
       "firstDay": "2025-11-30",
       "days": [
@@ -2092,11 +2077,21 @@
         },
         {
           "date": "2026-11-28",
-          "count": 0,
-          "level": 0
+          "count": 2,
+          "level": 1
+        }
+      ]
+    },
+    {
+      "firstDay": "2026-11-29",
+      "days": [
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "level": 1
         }
       ]
     }
   ],
-  "lastUpdated": "2026-11-28T09:54:18.544Z"
+  "lastUpdated": "2026-11-29T09:57:31.044Z"
 }
